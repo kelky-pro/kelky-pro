@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=SOC+Analyst+%7C+Threat+Detection+%26+IR;SIEM+%C2%B7+Log+Analysis+%C2%B7+IOC+Investigation;Addis+Ababa%2C+Ethiopia" alt="Typing SVG" />
 
 # Hi, I'm Kelkias 👋
 

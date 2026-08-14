@@ -1,7 +1,7 @@
 <div align="center">
 
 
-# Hi, I'm Kelkias 👋
+# Hello, Friend 👋
 
 ![Location](https://img.shields.io/badge/based%20in-Addis%20Ababa%2C%20Ethiopia-blue?style=flat-square)
 ![Role](https://img.shields.io/badge/role-SOC%20Analyst-critical?style=flat-square)

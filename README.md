@@ -14,7 +14,7 @@
 
 ## 👤 About Me
 
-SOC Analyst with nearly 5 years across banking operations and frontline cybersecurity. I monitor and triage security events daily, correlating logs across multiple sources to surface indicators of compromise and drive faster containment — working alongside IT and security engineering teams on remediation.
+SOC Analyst with 5+ years across banking operations and frontline cybersecurity. I monitor and triage security events daily, correlating logs across multiple sources to surface indicators of compromise and drive faster containment — working alongside IT and security engineering teams on remediation.
 
 My career path — digital banking operations → IT service management → SOC — gives me end-to-end visibility most SOC analysts don't get: I've seen these systems from the business side, the ops side, and now the security side.
 

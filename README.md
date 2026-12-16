@@ -14,12 +14,11 @@
 
 ## 👤 About Me
 
-SOC Analyst with nearly 5 years across banking operations and frontline cybersecurity.I monitor and triage security events daily, correlating logs across multiple sources to surface indicators of compromise and drive faster containment — working alongside IT and security engineering teams on remediation.
+SOC Analyst with nearly 5 years across banking operations and frontline cybersecurity. I monitor and triage security events daily, correlating logs across multiple sources to surface indicators of compromise and drive faster containment — working alongside IT and security engineering teams on remediation.
 
-My Career path 
-digital banking operations → IT service management → SOC — gives me end-to-end visibility most SOC analysts don't get: I've seen these systems from the business side, the ops side, and now the security side.
+My career path — digital banking operations → IT service management → SOC — gives me end-to-end visibility most SOC analysts don't get: I've seen these systems from the business side, the ops side, and now the security side.
 
-Currently pursuing my **MS in Cyber Security** at Addis Ababa Science Technology University, and building hands-on security research and skills outside the day job.
+Currently pursuing my **MS in Cyber Security** at Addis Ababa Science and Technology University, and building hands-on security research and skills outside the day job.
 
 ---
 
@@ -33,7 +32,7 @@ Currently pursuing my **MS in Cyber Security** at Addis Ababa Science Technology
 <img src="https://img.shields.io/badge/Pentest%20Frameworks-PTES%20%7C%20OWASP%20%7C%20NIST-black?style=for-the-badge"/>
 </p>
 
-
+---
 
 <div align="center">
 

@@ -34,6 +34,17 @@ Currently pursuing my **MS in Cyber Security** at Addis Ababa Science and Techno
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kelky-pro&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kelky-pro&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
 <div align="center">
 
 📫 **Reach me:** [kelkias15@gmail.com](mailto:kelkias15@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kelkias-sisaykassa-614554157)
